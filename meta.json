@@ -27,5 +27,378 @@
    "date": "2008"
   }
  ],
- "books": []
+ "books": [
+  {
+   "dir": "books/wul-chi06-03759",
+   "title": "蕩陰令張遷碑 (早稲田大学図書館)",
+   "source": "https://commons.wikimedia.org/wiki/File:WUL-chi06_03759_%E8%95%A9%E9%99%B0%E4%BB%A4%E5%BC%B5%E9%81%B7%E7%A2%91.pdf",
+   "credit": "蕩陰令張遷碑。早稲田大学図書館所蔵、パブリックドメイン (Wikimedia Commons の PDF「WUL-chi06 03759 蕩陰令張遷碑」から)",
+   "frames": [
+    {
+     "file": "books/wul-chi06-03759/images/001.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      456,
+      100,
+      1684,
+      1552
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/002.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      456,
+      100,
+      1684,
+      1552
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/003.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/003.jpg",
+     "page": "003.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      456,
+      100,
+      1684,
+      1548
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/004.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/004.jpg",
+     "page": "004.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      456,
+      100,
+      1680,
+      1544
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/005.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/005.jpg",
+     "page": "005.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      456,
+      104,
+      1684,
+      1544
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/006.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/006.jpg",
+     "page": "006.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      460,
+      104,
+      1680,
+      1544
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/007.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/007.jpg",
+     "page": "007.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      460,
+      104,
+      1676,
+      1544
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/008.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/008.jpg",
+     "page": "008.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      460,
+      108,
+      1676,
+      1540
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/009.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/009.jpg",
+     "page": "009.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      460,
+      108,
+      1672,
+      1536
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/010.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/010.jpg",
+     "page": "010.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      464,
+      108,
+      1672,
+      1536
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/011.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/011.jpg",
+     "page": "011.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      464,
+      108,
+      1672,
+      1540
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/012.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/012.jpg",
+     "page": "012.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      464,
+      108,
+      1672,
+      1540
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/013.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/013.jpg",
+     "page": "013.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      456,
+      96,
+      1676,
+      1540
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/014.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/014.jpg",
+     "page": "014.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      456,
+      96,
+      1676,
+      1540
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/015.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/015.jpg",
+     "page": "015.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      456,
+      96,
+      1676,
+      1540
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/016.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/016.jpg",
+     "page": "016.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      456,
+      96,
+      1676,
+      1540
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/017.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/017.jpg",
+     "page": "017.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      452,
+      96,
+      1680,
+      1544
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/018.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/018.jpg",
+     "page": "018.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      460,
+      96,
+      1672,
+      1544
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/019.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/019.jpg",
+     "page": "019.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      456,
+      96,
+      1676,
+      1544
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/020.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/020.jpg",
+     "page": "020.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      456,
+      96,
+      1676,
+      1544
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/021.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/021.jpg",
+     "page": "021.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      456,
+      96,
+      1676,
+      1548
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/022.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/022.jpg",
+     "page": "022.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      452,
+      92,
+      1680,
+      1552
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/023.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/023.jpg",
+     "page": "023.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      452,
+      96,
+      1684,
+      1548
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/024.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/024.jpg",
+     "page": "024.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      452,
+      96,
+      1680,
+      1548
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/025.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/025.jpg",
+     "page": "025.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      452,
+      96,
+      1684,
+      1548
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/026.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/026.jpg",
+     "page": "026.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      452,
+      96,
+      1684,
+      1552
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/027.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/027.jpg",
+     "page": "027.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      440,
+      104,
+      1696,
+      1560
+     ]
+    },
+    {
+     "file": "books/wul-chi06-03759/images/028.jpg",
+     "thumb": "books/wul-chi06-03759/thumbs/028.jpg",
+     "page": "028.jpg",
+     "width": 2592,
+     "height": 1728,
+     "rect": [
+      440,
+      100,
+      1696,
+      1560
+     ]
+    }
+   ]
+  }
+ ]
 }
